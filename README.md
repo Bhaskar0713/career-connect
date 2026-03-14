@@ -1,73 +1,95 @@
-# Welcome to your Lovable project
+# Career Connect – Job Portal Website
 
-## Project info
+## Overview
+Career Connect is a web-based job portal that connects job seekers and recruiters on a single platform. The system allows recruiters to post job openings and job seekers to search and apply for jobs easily. It simplifies the recruitment process by providing an online environment for job posting, searching, and application management.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+## Features
 
-## How can I edit this code?
+### Job Seeker
+- Register and login securely
+- Create and update profile
+- Search jobs by keyword and location
+- Apply for available job openings
+- View applied jobs
 
-There are several ways of editing your application.
+### Recruiter
+- Register and login
+- Post new job opportunities
+- Edit or delete job postings
+- View applicants for each job
 
-**Use Lovable**
+### Admin
+- Manage users
+- Manage job postings
+- Monitor platform activity
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## Technologies Used
 
-Changes made via Lovable will be committed automatically to this repo.
+Frontend
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
 
-**Use your preferred IDE**
+Backend
+- PHP
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Database
+- MySQL
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+## Project Structure
 
-Follow these steps:
+career-connect/
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+app/
+- controllers/
+- models/
+- views/
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+config/
 
-# Step 3: Install the necessary dependencies.
-npm i
+public/
+- assets/
+  - css/
+  - js/
+  - img/
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+sql/
 
-**Edit a file directly in GitHub**
+logs/
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+README.md
 
-**Use GitHub Codespaces**
+## Installation and Setup
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+1. Install XAMPP or any local server environment.
 
-## What technologies are used for this project?
+2. Move the project folder into:
 
-This project is built with:
+C:\xampp\htdocs\career-connect
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+3. Start Apache and MySQL in XAMPP.
 
-## How can I deploy this project?
+4. Open phpMyAdmin and create a database:
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+career_connect
 
-## Can I connect a custom domain to my Lovable project?
+5. Import the SQL file located in the **sql** folder.
 
-Yes, you can!
+6. Open your browser and run the project:
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+http://localhost/career-connect
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+## Project Purpose
+The main purpose of this project is to create an online platform where job seekers can find job opportunities and recruiters can easily post and manage job openings. The system reduces manual effort and improves the efficiency of the hiring process.
+
+## Future Improvements
+- Resume upload system
+- Job recommendation system
+- Email notifications for applications
+- Advanced job search filters
+- Online interview scheduling
+
+## Author
+Bhaskar Yadav  
+B.Tech Computer Science Engineering
